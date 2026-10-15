@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dj-king",
+    "title": "dj king",
+    "excerpt": "nothing here",
+    "content": [
+      "fadsfasdfasdfsdffasf\nas\nf\nasdf\nasf",
+      "asdf\nsa\ndf\ns\ndf\nas",
+      "asdfasdfasdfasdfasdfsadfasdfsadf"
+    ],
+    "category": "Advanced",
+    "readTime": "1 min read",
+    "publishedAt": "September 25, 2026",
+    "author": {
+      "name": "som King Editorial",
+      "role": "Puzzle Master",
+      "avatar": "/images/avatars/user-1.jpg"
+    },
+    "featuredImage": "/rightSides/3.png",
+    "tags": [
+      "Sudoku",
+      "Strategy",
+      "Logic"
+    ]
+  }
+]
